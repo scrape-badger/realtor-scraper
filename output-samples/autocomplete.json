@@ -1,0 +1,166 @@
+{
+  "market": "us",
+  "query": "San Diego",
+  "suggestions": [
+    {
+      "id": "city:ca_san-diego",
+      "type": "city",
+      "label": "San Diego, CA",
+      "city": "San Diego",
+      "state_code": "CA",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego_CA",
+      "geo_id": "433d8961-fabe-5e07-8b86-72a4cd401dba",
+      "coordinate": {
+        "lat": 32.830391,
+        "lon": -117.120923
+      },
+      "market": "us"
+    },
+    {
+      "id": "city:tx_san-diego",
+      "type": "city",
+      "label": "San Diego, TX",
+      "city": "San Diego",
+      "state_code": "TX",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego_TX",
+      "geo_id": "b1396692-2a79-51cb-8585-81b79e02348c",
+      "coordinate": {
+        "lat": 27.7608919,
+        "lon": -98.238905
+      },
+      "market": "us"
+    },
+    {
+      "id": "city:ca_san-diego-country-estates",
+      "type": "city",
+      "label": "San Diego Country Estates, CA",
+      "city": "San Diego Country Estates",
+      "state_code": "CA",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego-Country-Estates_CA",
+      "geo_id": "7c29ca34-d644-57b7-a670-a20e55d1dfad",
+      "coordinate": {
+        "lat": 33.0093755,
+        "lon": -116.7873141
+      },
+      "market": "us"
+    },
+    {
+      "id": "county:ca_san-diego",
+      "type": "county",
+      "label": "CA",
+      "city": null,
+      "state_code": "CA",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego-County_CA",
+      "geo_id": "facaf07a-342d-509d-8f65-774e64e1cbb1",
+      "coordinate": {
+        "lat": 33.0236041,
+        "lon": -116.7761174
+      },
+      "market": "us"
+    },
+    {
+      "id": "neigh:fl_miami_san-diego",
+      "type": "neighborhood",
+      "label": "Miami, FL",
+      "city": "Miami",
+      "state_code": "FL",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego_Miami_FL",
+      "geo_id": "c290daa3-22a3-5e0b-8510-c0a0a6c67f9f",
+      "coordinate": {
+        "lat": 25.755406,
+        "lon": -80.427572
+      },
+      "market": "us"
+    },
+    {
+      "id": "neigh:fl_miami_san-diego-north",
+      "type": "neighborhood",
+      "label": "Miami, FL",
+      "city": "Miami",
+      "state_code": "FL",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego-North_Miami_FL",
+      "geo_id": "3d251b92-2266-5808-b42c-d09eb01b42aa",
+      "coordinate": {
+        "lat": 25.756377,
+        "lon": -80.425592
+      },
+      "market": "us"
+    },
+    {
+      "id": "neigh:tx_corpus-christi_san-diego",
+      "type": "neighborhood",
+      "label": "Corpus Christi, TX",
+      "city": "Corpus Christi",
+      "state_code": "TX",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "San-Diego_Corpus-Christi_TX",
+      "geo_id": "0df1b7e6-8639-5689-8525-27c62aafc50a",
+      "coordinate": {
+        "lat": 27.764124,
+        "lon": -97.422063
+      },
+      "market": "us"
+    },
+    {
+      "id": "city:ca_rancho-san-diego",
+      "type": "city",
+      "label": "Rancho San Diego, CA",
+      "city": "Rancho San Diego",
+      "state_code": "CA",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "Rancho-San-Diego_CA",
+      "geo_id": "f1ca5b67-0deb-52e5-bee0-c5ac43935187",
+      "coordinate": {
+        "lat": 32.762405,
+        "lon": -116.9196906
+      },
+      "market": "us"
+    },
+    {
+      "id": "neigh:ca_san-diego_downtown-san-diego",
+      "type": "neighborhood",
+      "label": "San Diego, CA",
+      "city": "San Diego",
+      "state_code": "CA",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "Downtown-San-Diego_San-Diego_CA",
+      "geo_id": "9e652752-4e6d-50e5-92fa-b5c898ee1cf1",
+      "coordinate": {
+        "lat": 32.715777,
+        "lon": -117.16158
+      },
+      "market": "us"
+    },
+    {
+      "id": "neigh:ca_san-diego_eastern-san-diego",
+      "type": "neighborhood",
+      "label": "San Diego, CA",
+      "city": "San Diego",
+      "state_code": "CA",
+      "postal_code": null,
+      "country": "USA",
+      "slug_id": "Eastern-San-Diego_San-Diego_CA",
+      "geo_id": "ab6621d7-3abe-5914-8e7c-ee558c07d353",
+      "coordinate": {
+        "lat": 32.813232,
+        "lon": -117.064495
+      },
+      "market": "us"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "markets": [
+    {
+      "code": "us",
+      "domain": "realtor.com",
+      "country": "US",
+      "currency": "USD",
+      "locale": "en-US",
+      "name": "United States"
+    },
+    {
+      "code": "ca",
+      "domain": "realtor.ca",
+      "country": "CA",
+      "currency": "CAD",
+      "locale": "en-CA",
+      "name": "Canada"
+    }
+  ]
+}

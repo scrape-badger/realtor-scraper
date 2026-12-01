@@ -1,0 +1,932 @@
+{
+  "property_id": "8102930727",
+  "listing_id": "2991781467",
+  "mls_number": null,
+  "market": "us",
+  "country": "US",
+  "url": "https://www.realtor.com/realestateandhomes-detail/1704-Shelbourne-Dr_Austin_TX_78752_M81029-30727",
+  "status": "for_sale",
+  "transaction_type": "sale",
+  "currency": "USD",
+  "list_price": 400000.0,
+  "list_price_formatted": null,
+  "list_price_min": null,
+  "list_price_max": null,
+  "price_per_sqft": 257.0,
+  "price_reduced_amount": null,
+  "last_sold_price": null,
+  "last_sold_date_utc": "2022-10-21",
+  "last_sold_date_at": "2022-10-21T00:00:00Z",
+  "hoa_fee": 0.0,
+  "property_type": "single_family",
+  "sub_type": null,
+  "beds": 3.0,
+  "baths": 2.0,
+  "baths_full": 2.0,
+  "baths_half": null,
+  "sqft": 1556.0,
+  "lot_sqft": 9561.0,
+  "year_built": 1969,
+  "stories": 1.0,
+  "garage": 2.0,
+  "rooms": null,
+  "parking_spaces": null,
+  "address": {
+    "line": "1704 Shelbourne Dr",
+    "city": "Austin",
+    "state": "Texas",
+    "state_code": "TX",
+    "postal_code": "78752",
+    "country": "US",
+    "neighborhood": "Creekside",
+    "county": "Travis",
+    "coordinate": {
+      "lat": 30.327864,
+      "lon": -97.683779
+    }
+  },
+  "description_text": "LENDER-APPROVED SHORT SALE! OVER $31,000 IN RECENT UPGRADES. THIS PROPERTY WAS OFFERED FOR $625,000 JUST 4 YEARS AGO AND SOLD FOR CLOSE TO THAT. Pool + sunroom + charm in the heart of Austin - this one checks all the boxes. Warm and inviting 3-bedroom, 2-bath home offering 1,556 square feet of thoughtfully designed living space. Bright, open living areas create effortless flow for everyday living and easy entertaining, with natural light enhancing the welcoming feel throughout. The spacious living room connects seamlessly to the kitchen, while a standout light-filled sunroom offers the perfect flex space for a home office, creative studio, workout room, or relaxed morning coffee retreat overlooking the backyard. Step outside to your private oasis featuring a sparkling pool - ideal for cooling off during long Austin summers, hosting weekend gatherings, or unwinding after a busy day. The backyard provides space to lounge, dine, and enjoy indoor-outdoor living year-round. Three comfortable bedrooms offer flexibility for guests, remote work, or growing households.",
+  "primary_photo": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m4003346858s.jpg",
+  "photo_count": 38,
+  "photos": [
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m4003346858s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior",
+        "exterior",
+        "exterior",
+        "exterior"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m620270851s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior",
+        "exterior",
+        "swimming_pool",
+        "exterior",
+        "exterior"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m3183099925s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1863049190s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m2862359800s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m3350845468s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "kitchen"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1874743239s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "kitchen"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m932535787s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "kitchen"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m3427936412s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "kitchen"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1940336988s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "kitchen"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m3831059981s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "dining_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m628135934s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m2194611085s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "dining_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m38510867s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1037044971s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m4242193620s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m2955624456s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "kitchen"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m860072490s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1591285347s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m438036259s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1548132139s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1814913221s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "living_room"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m4124081818s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bedroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1762727775s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bedroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m27296118s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bedroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m2782134172s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bathroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m88964862s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bathroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m2116893584s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m3094027538s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bedroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m3833927024s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bedroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1340389571s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m943391462s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "bathroom"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1340389571s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m582651802s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "unknown"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m292886547s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior",
+        "exterior"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1377787208s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior",
+        "exterior",
+        "swimming_pool"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m2821329280s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior",
+        "exterior",
+        "swimming_pool"
+      ],
+      "description": null
+    },
+    {
+      "href": "http://ap.rdcpix.com/d35f307687bd662693dfc1958f2a9e63l-m1077284350s.jpg",
+      "href_high": null,
+      "href_med": null,
+      "href_low": null,
+      "tags": [
+        "exterior"
+      ],
+      "description": null
+    }
+  ],
+  "virtual_tours": [],
+  "videos": [],
+  "flags": {
+    "is_new_listing": false,
+    "is_pending": true,
+    "is_contingent": null,
+    "is_foreclosure": null,
+    "is_new_construction": null,
+    "is_price_reduced": null,
+    "is_coming_soon": null
+  },
+  "tags": [],
+  "list_date_utc": "2026-02-21T14:21:38Z",
+  "list_date_at": "2026-02-21T14:21:38Z",
+  "last_update_utc": "2026-11-16T18:12:10Z",
+  "last_update_at": "2026-11-16T18:12:10Z",
+  "days_on_market": null,
+  "agents": [
+    {
+      "agent_id": null,
+      "name": "Knolly Williams",
+      "first_name": null,
+      "last_name": null,
+      "title": null,
+      "type": "seller",
+      "email": "knolly@knolly.com",
+      "phones": [
+        {
+          "number": "7372051640",
+          "type": "Mobile",
+          "ext": "",
+          "primary": null
+        }
+      ],
+      "photo": null,
+      "href": null,
+      "office": {
+        "name": "eXp Realty, LLC",
+        "email": null,
+        "href": null,
+        "logo": null,
+        "phones": [
+          {
+            "number": "8885197431",
+            "type": "Office",
+            "ext": null,
+            "primary": null
+          }
+        ],
+        "address": null
+      },
+      "broker": "eXp Realty, LLC",
+      "nrds_id": null,
+      "state_license": null
+    }
+  ],
+  "source_mls_id": "AUTX",
+  "source_mls_name": "mls",
+  "open_houses": [],
+  "details": [
+    {
+      "category": "Appliances",
+      "text": [
+        "Dishwasher",
+        "Disposal",
+        "Dryer",
+        "Gas Range",
+        "Microwave",
+        "Free-Standing Gas Range",
+        "Free-Standing Refrigerator",
+        "Stainless Steel Appliance(s)",
+        "Washer",
+        "Water Heater",
+        "Laundry Features: Inside, Laundry Room"
+      ]
+    },
+    {
+      "category": "Bedrooms",
+      "text": [
+        "Bedrooms: 3",
+        "Bedrooms On Main Level: 3",
+        "Primary Bedroom Level: Main"
+      ]
+    },
+    {
+      "category": "Interior Features",
+      "text": [
+        "Ceiling Fan(s)",
+        "Beamed Ceilings",
+        "Granite Counters",
+        "Stone Counters",
+        "Open Floorplan",
+        "Primary Bedroom on Main",
+        "Walk-In Closet(s)",
+        "Flooring: Carpet, Wood",
+        "Window Features: Aluminum Frames"
+      ]
+    },
+    {
+      "category": "Bathrooms",
+      "text": [
+        "Total Bathrooms: 2",
+        "Full Bathrooms: 2"
+      ]
+    },
+    {
+      "category": "Heating and Cooling",
+      "text": [
+        "Cooling Features: Ceiling Fan(s), Central Air",
+        "Fireplace Features: Gas, Living Room",
+        "Heating Features: Central, Natural Gas",
+        "Heating: Yes",
+        "Number of Fireplaces: 1",
+        "Ceiling Fans: Yes"
+      ]
+    },
+    {
+      "category": "Exterior and Lot Features",
+      "text": [
+        "Private Yard",
+        "Fencing: Back Yard, Wood",
+        "Other Structures: Shed(s), Storage",
+        "Patio And Porch Features: Covered, Deck, Enclosed, Rear Porch",
+        "Porch: Yes",
+        "Deck: Yes"
+      ]
+    },
+    {
+      "category": "Land Info",
+      "text": [
+        "Additional Parcels: No",
+        "Lot Description: Back Yard, Curbs, Trees-Medium (20 Ft - 40 Ft)",
+        "Lot Size Acres: 0.2195",
+        "Lot Size Square Feet: 9561"
+      ]
+    },
+    {
+      "category": "Pool and Spa",
+      "text": [
+        "Pool Features: Fenced, In Ground, Outdoor Pool",
+        "Pool Private: Yes"
+      ]
+    },
+    {
+      "category": "Garage and Parking",
+      "text": [
+        "Covered Spaces: 2",
+        "Garage Spaces: 2",
+        "Parking Features: Driveway, Garage, Garage Door Opener",
+        "Parking Total: 2"
+      ]
+    },
+    {
+      "category": "Home Features",
+      "text": [
+        "View: Pool",
+        "Security Features: Security System, Smoke Detector(s)"
+      ]
+    },
+    {
+      "category": "Homeowners Association",
+      "text": [
+        "Association: No",
+        "Calculated Total Monthly Association Fees: 0"
+      ]
+    },
+    {
+      "category": "School Information",
+      "text": [
+        "Elementary School: Andrews",
+        "High School: Northeast Early College",
+        "High School District: Austin ISD",
+        "Middle School: Webb",
+        "School District: Austin ISD"
+      ]
+    },
+    {
+      "category": "Other Property Info",
+      "text": [
+        "Annual Tax Amount: 12242",
+        "Tax Block: J",
+        "Source Listing Status: Active Under Contract",
+        "Tax Exemptions: Homestead",
+        "County: Travis",
+        "Directions: If you are coming from 290 West, exit Berkman Dr & Cameron Rd, turn R on Creekside, then L onto Coronado Hills, R on Glenhill, then R on Shelbourne, your destination 1704 Shelbourne will be 2nd house on your left. If you are coming from Dessau/Cameron Rd, turn L onto Coronado Hills, L onto Glenhill, then R on to Shelbourne, your destination is 2nd home on your left - 1704 Shelbourne",
+        "Tax Year: 2025",
+        "Source Property Type: Residential",
+        "Area: 3",
+        "Source Neighborhood: Creekside",
+        "Ownership Type: Fee-Simple",
+        "Parcel Number: 02282102100000",
+        "Subdivision: Creekside",
+        "Property Subtype: Single Family Residence"
+      ]
+    },
+    {
+      "category": "Building and Construction",
+      "text": [
+        "Total Square Feet Living: 1556",
+        "Year Built: 1969",
+        "Construction Materials: Brick Veneer",
+        "Direction Faces: Southwest",
+        "Foundation Details: Slab",
+        "Levels: One",
+        "Living Area Source: Public Records",
+        "Property Age: 57",
+        "Property Condition: Updated/Remodeled",
+        "Roof: Asphalt, Composition",
+        "Levels or Stories: One",
+        "House Style: Single level Floor Plan",
+        "Total Area Sqft: 1556",
+        "Year Built Source: Public Records"
+      ]
+    },
+    {
+      "category": "Utilities",
+      "text": [
+        "Sewer: Public Sewer",
+        "Electricity Connected",
+        "Natural Gas Connected",
+        "Sewer Connected",
+        "Water Connected",
+        "Water Source: Public"
+      ]
+    }
+  ],
+  "amenities": [],
+  "tax_history": [
+    {
+      "year": 2026,
+      "tax": 10568.0,
+      "assessment_building": 413615.0,
+      "assessment_land": 102817.0,
+      "assessment_total": 516432.0
+    },
+    {
+      "year": 2025,
+      "tax": 11854.0,
+      "assessment_building": 495362.0,
+      "assessment_land": 102817.0,
+      "assessment_total": 598179.0
+    },
+    {
+      "year": 2023,
+      "tax": 10569.0,
+      "assessment_building": 484194.0,
+      "assessment_land": 100000.0,
+      "assessment_total": 584194.0
+    },
+    {
+      "year": 2022,
+      "tax": 8133.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 339690.0
+    },
+    {
+      "year": 2021,
+      "tax": 7563.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 308809.0
+    },
+    {
+      "year": 2020,
+      "tax": 6623.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 280735.0
+    },
+    {
+      "year": 2019,
+      "tax": 6166.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 255214.0
+    },
+    {
+      "year": 2018,
+      "tax": 5650.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 232013.0
+    },
+    {
+      "year": 2017,
+      "tax": 5174.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 210921.0
+    },
+    {
+      "year": 2016,
+      "tax": 4842.0,
+      "assessment_building": 141746.0,
+      "assessment_land": 50000.0,
+      "assessment_total": 191746.0
+    },
+    {
+      "year": 2014,
+      "tax": 4195.0,
+      "assessment_building": 126283.0,
+      "assessment_land": 50000.0,
+      "assessment_total": 176283.0
+    },
+    {
+      "year": 2013,
+      "tax": 4063.0,
+      "assessment_building": 131300.0,
+      "assessment_land": 50000.0,
+      "assessment_total": 181300.0
+    },
+    {
+      "year": 2012,
+      "tax": 4319.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 175636.0
+    },
+    {
+      "year": 2011,
+      "tax": 4069.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 159669.0
+    },
+    {
+      "year": 2010,
+      "tax": 3522.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 145154.0
+    },
+    {
+      "year": 2009,
+      "tax": 3162.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 131958.0
+    },
+    {
+      "year": 2008,
+      "tax": 2841.0,
+      "assessment_building": null,
+      "assessment_land": null,
+      "assessment_total": 155467.0
+    }
+  ],
+  "price_history": [
+    {
+      "date_utc": "2026-10-15",
+      "date_at": "2026-10-15T00:00:00Z",
+      "event": "Price Changed",
+      "price": 400000.0,
+      "price_per_sqft": 257.0694087403599,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2026-08-25",
+      "date_at": "2026-08-25T00:00:00Z",
+      "event": "Price Changed",
+      "price": 395000.0,
+      "price_per_sqft": 253.8560411311054,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2026-07-10",
+      "date_at": "2026-07-10T00:00:00Z",
+      "event": "Price Changed",
+      "price": 420000.0,
+      "price_per_sqft": 269.92287917737787,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2026-03-23",
+      "date_at": "2026-03-23T00:00:00Z",
+      "event": "Price Changed",
+      "price": 575000.0,
+      "price_per_sqft": 369.53727506426736,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2026-03-05",
+      "date_at": "2026-03-05T00:00:00Z",
+      "event": "Price Changed",
+      "price": 599000.0,
+      "price_per_sqft": 384.96143958868896,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2026-02-21",
+      "date_at": "2026-02-21T00:00:00Z",
+      "event": "Listed",
+      "price": 615000.0,
+      "price_per_sqft": 395.24421593830334,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2022-10-21",
+      "date_at": "2022-10-21T00:00:00Z",
+      "event": "Sold",
+      "price": 0.0,
+      "price_per_sqft": 0.0,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2022-10-21",
+      "date_at": "2022-10-21T00:00:00Z",
+      "event": "Listing removed",
+      "price": 0.0,
+      "price_per_sqft": null,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2022-09-09",
+      "date_at": "2022-09-09T00:00:00Z",
+      "event": "Price Changed",
+      "price": 625000.0,
+      "price_per_sqft": 401.67095115681235,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2022-08-25",
+      "date_at": "2022-08-25T00:00:00Z",
+      "event": "Price Changed",
+      "price": 674000.0,
+      "price_per_sqft": 433.16195372750644,
+      "source_listing_id": null
+    },
+    {
+      "date_utc": "2022-07-07",
+      "date_at": "2022-07-07T00:00:00Z",
+      "event": "Listed",
+      "price": 675000.0,
+      "price_per_sqft": 433.80462724935734,
+      "source_listing_id": null
+    }
+  ],
+  "schools": [
+    {
+      "name": "Northeast Early College High School",
+      "rating": 3.0,
+      "education_levels": [
+        "high"
+      ],
+      "grades": null,
+      "distance_miles": 0.5,
+      "district": null
+    },
+    {
+      "name": "Andrews Elementary School",
+      "rating": 3.0,
+      "education_levels": [
+        "elementary"
+      ],
+      "grades": null,
+      "distance_miles": 0.8,
+      "district": null
+    },
+    {
+      "name": "Webb Middle School",
+      "rating": 2.0,
+      "education_levels": [
+        "middle"
+      ],
+      "grades": null,
+      "distance_miles": 1.4,
+      "district": null
+    },
+    {
+      "name": "Greater Calvary Academy",
+      "rating": null,
+      "education_levels": [
+        "elementary"
+      ],
+      "grades": null,
+      "distance_miles": 0.7,
+      "district": null
+    }
+  ],
+  "estimates": []
+}
