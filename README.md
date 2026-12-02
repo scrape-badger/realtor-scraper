@@ -178,7 +178,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (518 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (519 KB)
 
 ### Search sold homes
 
@@ -221,7 +221,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-sold.mjs) · [cURL](examples/curl/search-sold.sh) · [Output sample](output-samples/search-sold.json) (374 KB)
+[Node.js](examples/nodejs/search-sold.mjs) · [cURL](examples/curl/search-sold.sh) · [Output sample](output-samples/search-sold.json) (514 KB)
 
 ### Search rentals
 
@@ -365,7 +365,7 @@ A real response from `GET /v1/realtor/search`, trimmed to the first items of eac
 
 ```json
 {
-  "total": 6127,
+  "total": 6129,
   "count": 40,
   "page": 1,
   "results": [
@@ -418,7 +418,7 @@ A real response from `GET /v1/realtor/search`, trimmed to the first items of eac
       },
       "description_text": "WOODLAND HILLS | OVERSIZED CORNER LOT | UPDATED KITCHEN | HUGE BACKYARD | LOCATED NEAR UT | Welcome to this beautifully updated two-story home in East Austin's desirable Woodland Hills community! Set on an expansive corn…",
       "primary_photo": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m2441438747s.jpg",
-      "photo_count": 3,
+      "photo_count": 8,
       "photos": [
         {
           "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m2441438747s.jpg",

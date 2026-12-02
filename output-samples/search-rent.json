@@ -1,7 +1,7 @@
 {
   "market": "us",
   "country": "US",
-  "total": 15674,
+  "total": 15694,
   "count": 40,
   "page": 1,
   "total_pages": null,
@@ -1038,8 +1038,8 @@
       ],
       "list_date_utc": "2025-12-20T01:21:05.000000Z",
       "list_date_at": "2025-12-20T01:21:05Z",
-      "last_update_utc": "2026-11-23T22:44:27Z",
-      "last_update_at": "2026-11-23T22:44:27Z",
+      "last_update_utc": "2026-12-01T22:06:01Z",
+      "last_update_at": "2026-12-01T22:06:01Z",
       "days_on_market": null,
       "agents": [
         {
@@ -6467,7 +6467,7 @@
       "virtual_tours": [],
       "videos": [],
       "flags": {
-        "is_new_listing": true,
+        "is_new_listing": false,
         "is_pending": null,
         "is_contingent": null,
         "is_foreclosure": null,
@@ -6939,8 +6939,8 @@
       ],
       "list_date_utc": "2025-12-16T15:41:01.000000Z",
       "list_date_at": "2025-12-16T15:41:01Z",
-      "last_update_utc": "2026-12-01T00:09:53Z",
-      "last_update_at": "2026-12-01T00:09:53Z",
+      "last_update_utc": "2026-12-01T23:03:59Z",
+      "last_update_at": "2026-12-01T23:03:59Z",
       "days_on_market": null,
       "agents": [
         {
@@ -9918,444 +9918,6 @@
       "open_houses": []
     },
     {
-      "property_id": "9634708441",
-      "listing_id": "3000950047",
-      "mls_number": null,
-      "market": "us",
-      "country": "US",
-      "url": "https://www.realtor.com/rentals/details/3233-S-King-Dr_Chicago_IL_60616_M96347-08441",
-      "status": "for_rent",
-      "transaction_type": "rent",
-      "currency": "USD",
-      "list_price": null,
-      "list_price_formatted": null,
-      "list_price_min": 1065.0,
-      "list_price_max": 2505.0,
-      "price_per_sqft": null,
-      "price_reduced_amount": null,
-      "last_sold_price": null,
-      "last_sold_date_utc": null,
-      "last_sold_date_at": null,
-      "hoa_fee": null,
-      "property_type": "apartment",
-      "sub_type": null,
-      "beds": null,
-      "baths": null,
-      "baths_full": null,
-      "baths_half": null,
-      "sqft": null,
-      "lot_sqft": null,
-      "year_built": null,
-      "stories": null,
-      "garage": null,
-      "rooms": null,
-      "parking_spaces": null,
-      "address": {
-        "line": "3233 S King Dr",
-        "city": "Chicago",
-        "state": "Illinois",
-        "state_code": "IL",
-        "postal_code": "60616",
-        "country": "US",
-        "neighborhood": null,
-        "county": "Cook",
-        "coordinate": {
-          "lat": 41.835925,
-          "lon": -87.616898
-        }
-      },
-      "description_text": "Lake Meadows is a premier residential community located in the heart of the historic Bronzeville neighborhood, just south of downtown Chicago. Spread over 70 acres of open space and mature trees, Lake Meadows offers a peaceful and comfortable living environment for residents. Studios, 1-Bedroom, 2-Bedroom, and 3-Bedroom floorplans can be found within the four high-rise residential buildings and five mid-rise residential buildings. Our community is located just a short walk away from both Illinois Tech and Lake Michigans 33rd Street beach. Public transportation options like Chicagos public bus, L and Metra stops are easily accessible, making commuting a breeze for residents without a car. For those with a car, fast access to the Dan Ryan, Eisenhower, and Lake Shore Drive expressways is available.Just a few steps away from your home is the Lake Meadows Shopping Center, which includes a supermarket, restaurants, and retail stores.",
-      "primary_photo": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1612206871s.jpg",
-      "photo_count": 28,
-      "photos": [
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1612206871s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "condo"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3410318582s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "aerial_view",
-            "farm",
-            "water_view"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f329258443s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3754289178s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3568285057s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1448134699s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2745777632s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2640774606s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "kitchen"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2510556316s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2972747811s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bedroom"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1413237120s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bedroom"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3436906904s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bedroom"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1930643475s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bathroom"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f487979570s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bathroom"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1029759122s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "farm"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3134570628s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "aerial_view",
-            "condo",
-            "road"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f872940852s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "living_room"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f582955513s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "gymnasium"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2134492607s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "gymnasium"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f364626657s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "kitchen"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f299889022s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "kitchen"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2602151037s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "kitchen"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2768479608s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "other_interiors"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1252026590s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "other_interiors"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f445903291s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "closet"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f857227409s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "other_interiors"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1640785516s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bathroom"
-          ],
-          "description": null
-        },
-        {
-          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3151697650s.jpg",
-          "href_high": null,
-          "href_med": null,
-          "href_low": null,
-          "tags": [
-            "bathroom"
-          ],
-          "description": null
-        }
-      ],
-      "virtual_tours": [],
-      "videos": [],
-      "flags": {
-        "is_new_listing": false,
-        "is_pending": null,
-        "is_contingent": null,
-        "is_foreclosure": null,
-        "is_new_construction": null,
-        "is_price_reduced": null,
-        "is_coming_soon": null
-      },
-      "tags": [
-        "community_gym",
-        "laundry_room",
-        "tennis_court",
-        "pets_allowed",
-        "community_no_fee",
-        "parking_garage",
-        "floor_plan",
-        "big_lot",
-        "beach",
-        "lake",
-        "den",
-        "shopping"
-      ],
-      "list_date_utc": "2026-09-21T13:48:50.000000Z",
-      "list_date_at": "2026-09-21T13:48:50Z",
-      "last_update_utc": "2026-12-01T13:28:03Z",
-      "last_update_at": "2026-12-01T13:28:03Z",
-      "days_on_market": null,
-      "agents": [
-        {
-          "agent_id": null,
-          "name": "Zillow",
-          "first_name": null,
-          "last_name": null,
-          "title": null,
-          "type": "management",
-          "email": null,
-          "phones": [],
-          "photo": null,
-          "href": null,
-          "office": {
-            "name": "Fernwood Property Management, LLC",
-            "email": null,
-            "href": null,
-            "logo": null,
-            "phones": [
-              {
-                "number": null,
-                "type": "office",
-                "ext": null,
-                "primary": null
-              },
-              {
-                "number": "2244006810",
-                "type": "primary",
-                "ext": null,
-                "primary": null
-              }
-            ],
-            "address": null
-          },
-          "broker": null,
-          "nrds_id": null,
-          "state_license": null
-        },
-        {
-          "agent_id": null,
-          "name": "Zillow",
-          "first_name": null,
-          "last_name": null,
-          "title": null,
-          "type": "community",
-          "email": null,
-          "phones": [],
-          "photo": null,
-          "href": null,
-          "office": {
-            "name": "Lake Meadows Apartments",
-            "email": null,
-            "href": null,
-            "logo": null,
-            "phones": [
-              {
-                "number": "2244006810",
-                "type": "office",
-                "ext": null,
-                "primary": null
-              }
-            ],
-            "address": null
-          },
-          "broker": null,
-          "nrds_id": null,
-          "state_license": null
-        }
-      ],
-      "source_mls_id": "ZILL",
-      "source_mls_name": "community",
-      "open_houses": []
-    },
-    {
       "property_id": "7538567131",
       "listing_id": "2966796061",
       "mls_number": null,
@@ -10884,6 +10446,444 @@
             "phones": [
               {
                 "number": "7732323502",
+                "type": "office",
+                "ext": null,
+                "primary": null
+              }
+            ],
+            "address": null
+          },
+          "broker": null,
+          "nrds_id": null,
+          "state_license": null
+        }
+      ],
+      "source_mls_id": "ZILL",
+      "source_mls_name": "community",
+      "open_houses": []
+    },
+    {
+      "property_id": "9634708441",
+      "listing_id": "3000950047",
+      "mls_number": null,
+      "market": "us",
+      "country": "US",
+      "url": "https://www.realtor.com/rentals/details/3233-S-King-Dr_Chicago_IL_60616_M96347-08441",
+      "status": "for_rent",
+      "transaction_type": "rent",
+      "currency": "USD",
+      "list_price": null,
+      "list_price_formatted": null,
+      "list_price_min": 1065.0,
+      "list_price_max": 2505.0,
+      "price_per_sqft": null,
+      "price_reduced_amount": null,
+      "last_sold_price": null,
+      "last_sold_date_utc": null,
+      "last_sold_date_at": null,
+      "hoa_fee": null,
+      "property_type": "apartment",
+      "sub_type": null,
+      "beds": null,
+      "baths": null,
+      "baths_full": null,
+      "baths_half": null,
+      "sqft": null,
+      "lot_sqft": null,
+      "year_built": 1954,
+      "stories": null,
+      "garage": null,
+      "rooms": null,
+      "parking_spaces": null,
+      "address": {
+        "line": "3233 S King Dr",
+        "city": "Chicago",
+        "state": "Illinois",
+        "state_code": "IL",
+        "postal_code": "60616",
+        "country": "US",
+        "neighborhood": null,
+        "county": "Cook",
+        "coordinate": {
+          "lat": 41.835925,
+          "lon": -87.616898
+        }
+      },
+      "description_text": "Lake Meadows is a premier residential community located in the heart of the historic Bronzeville neighborhood, just south of downtown Chicago. Spread over 70 acres of open space and mature trees, Lake Meadows offers a peaceful and comfortable living environment for residents. Studios, 1-Bedroom, 2-Bedroom, and 3-Bedroom floorplans can be found within the four high-rise residential buildings and five mid-rise residential buildings. Our community is located just a short walk away from both Illinois Tech and Lake Michigans 33rd Street beach. Public transportation options like Chicagos public bus, L and Metra stops are easily accessible, making commuting a breeze for residents without a car. For those with a car, fast access to the Dan Ryan, Eisenhower, and Lake Shore Drive expressways is available.Just a few steps away from your home is the Lake Meadows Shopping Center, which includes a supermarket, restaurants, and retail stores.",
+      "primary_photo": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1612206871s.jpg",
+      "photo_count": 28,
+      "photos": [
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1612206871s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "condo"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3410318582s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "aerial_view",
+            "farm",
+            "water_view"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f329258443s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3754289178s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3568285057s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1448134699s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2745777632s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2640774606s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "kitchen"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2510556316s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2972747811s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bedroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1413237120s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bedroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3436906904s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bedroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1930643475s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bathroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f487979570s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bathroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1029759122s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "farm"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3134570628s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "aerial_view",
+            "condo",
+            "road"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f872940852s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "living_room"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f582955513s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "gymnasium"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2134492607s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "gymnasium"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f364626657s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "kitchen"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f299889022s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "kitchen"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2602151037s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "kitchen"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f2768479608s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "other_interiors"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1252026590s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "other_interiors"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f445903291s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "closet"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f857227409s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "other_interiors"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f1640785516s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bathroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ar.rdcpix.com/91740541ca0fa8900cd3e8ed68c04160c-f3151697650s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bathroom"
+          ],
+          "description": null
+        }
+      ],
+      "virtual_tours": [],
+      "videos": [],
+      "flags": {
+        "is_new_listing": false,
+        "is_pending": null,
+        "is_contingent": null,
+        "is_foreclosure": null,
+        "is_new_construction": null,
+        "is_price_reduced": null,
+        "is_coming_soon": null
+      },
+      "tags": [
+        "community_gym",
+        "laundry_room",
+        "tennis_court",
+        "pets_allowed",
+        "community_no_fee",
+        "parking_garage",
+        "floor_plan",
+        "big_lot",
+        "beach",
+        "lake",
+        "den",
+        "shopping"
+      ],
+      "list_date_utc": "2026-09-21T13:48:50.000000Z",
+      "list_date_at": "2026-09-21T13:48:50Z",
+      "last_update_utc": "2026-12-01T22:25:59Z",
+      "last_update_at": "2026-12-01T22:25:59Z",
+      "days_on_market": null,
+      "agents": [
+        {
+          "agent_id": null,
+          "name": "Zillow",
+          "first_name": null,
+          "last_name": null,
+          "title": null,
+          "type": "management",
+          "email": null,
+          "phones": [],
+          "photo": null,
+          "href": null,
+          "office": {
+            "name": "Fernwood Property Management, LLC",
+            "email": null,
+            "href": null,
+            "logo": null,
+            "phones": [
+              {
+                "number": null,
+                "type": "office",
+                "ext": null,
+                "primary": null
+              },
+              {
+                "number": "2244006810",
+                "type": "primary",
+                "ext": null,
+                "primary": null
+              }
+            ],
+            "address": null
+          },
+          "broker": null,
+          "nrds_id": null,
+          "state_license": null
+        },
+        {
+          "agent_id": null,
+          "name": "Zillow",
+          "first_name": null,
+          "last_name": null,
+          "title": null,
+          "type": "community",
+          "email": null,
+          "phones": [],
+          "photo": null,
+          "href": null,
+          "office": {
+            "name": "Lake Meadows",
+            "email": null,
+            "href": null,
+            "logo": null,
+            "phones": [
+              {
+                "number": "2244006810",
                 "type": "office",
                 "ext": null,
                 "primary": null

@@ -1,7 +1,7 @@
 {
   "market": "us",
   "country": "US",
-  "total": 6127,
+  "total": 6129,
   "count": 40,
   "page": 1,
   "total_pages": null,
@@ -55,7 +55,7 @@
       },
       "description_text": "WOODLAND HILLS | OVERSIZED CORNER LOT | UPDATED KITCHEN | HUGE BACKYARD | LOCATED NEAR UT | Welcome to this beautifully updated two-story home in East Austin's desirable Woodland Hills community! Set on an expansive corner lot with neighbors on just one side, this home offers inviting space and privacy. Step inside to discover a bright, open layout, comfortable living spaces, and a stylish updated kitchen featuring modern cabinetry, stainless steel appliances, and a built-in wine cooler! The oversized, fenced backyard with mature trees and a covered patio creates the perfect setting for weekend BBQs, outdoor entertaining, or simply unwinding. An extended two-car garage provides exceptional additional storage without sacrificing parking space. Enjoy neighborhood amenities including a community pool, playground, and scenic walking and biking trails. Conveniently located near Walter E. Long Metropolitan Park, Mueller's popular shopping and dining destinations, East Austin's vibrant entertainment scene, UT Austin, and Dell Medical School, with access to Downtown Austin, Tesla, Samsung, and major highways including US-183 and SH-130. Experience the perfect combination of modern comfort, outdoor living, and East Austin convenience. Schedule your private showing today! SHORT SALE: all offers MUST be submitted online; please go to ssOffer for detailed instructions and to download REQUIRED Addenda. Buyer's agents should direct all short sale process questions to ssOffer. SHOWING INFORMATION: Please refer to the MLS for scheduling showings.",
       "primary_photo": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m2441438747s.jpg",
-      "photo_count": 3,
+      "photo_count": 8,
       "photos": [
         {
           "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m2441438747s.jpg",
@@ -95,12 +95,62 @@
             "far"
           ],
           "description": null
+        },
+        {
+          "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m81772324s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bathroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m1808695043s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "other_interiors"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m3027396189s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "other_interiors"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m2318177194s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "bathroom"
+          ],
+          "description": null
+        },
+        {
+          "href": "http://ap.rdcpix.com/34d7ede0760b5c22f2fdc6982729a5b4l-m3194017169s.jpg",
+          "href_high": null,
+          "href_med": null,
+          "href_low": null,
+          "tags": [
+            "kitchen"
+          ],
+          "description": null
         }
       ],
       "virtual_tours": [],
       "videos": [],
       "flags": {
-        "is_new_listing": true,
+        "is_new_listing": false,
         "is_pending": null,
         "is_contingent": null,
         "is_foreclosure": null,
@@ -138,8 +188,8 @@
       ],
       "list_date_utc": "2026-11-17T23:43:56.000000Z",
       "list_date_at": "2026-11-17T23:43:56Z",
-      "last_update_utc": "2026-12-01T19:06:30Z",
-      "last_update_at": "2026-12-01T19:06:30Z",
+      "last_update_utc": "2026-12-01T22:37:39Z",
+      "last_update_at": "2026-12-01T22:37:39Z",
       "days_on_market": null,
       "agents": [],
       "source_mls_id": "ZIPR",
@@ -5277,8 +5327,8 @@
       ],
       "list_date_utc": "2026-10-29T15:46:57.000000Z",
       "list_date_at": "2026-10-29T15:46:57Z",
-      "last_update_utc": "2026-12-01T03:14:09Z",
-      "last_update_at": "2026-12-01T03:14:09Z",
+      "last_update_utc": "2026-12-01T22:12:09Z",
+      "last_update_at": "2026-12-01T22:12:09Z",
       "days_on_market": null,
       "agents": [
         {
@@ -16554,8 +16604,8 @@
       ],
       "list_date_utc": "2026-09-25T17:03:31.000000Z",
       "list_date_at": "2026-09-25T17:03:31Z",
-      "last_update_utc": "2026-11-03T13:31:11Z",
-      "last_update_at": "2026-11-03T13:31:11Z",
+      "last_update_utc": "2026-12-01T23:45:09Z",
+      "last_update_at": "2026-12-01T23:45:09Z",
       "days_on_market": null,
       "agents": [
         {
